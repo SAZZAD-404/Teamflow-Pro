@@ -1,0 +1,6 @@
+# Build
+dist/
+dist-ssr/
+
+# Environment
+.env.local
